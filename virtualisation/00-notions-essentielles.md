@@ -34,7 +34,7 @@ Avec VMware Workstation Pro, l’ordinateur Windows, Linux ou macOS est l’hôt
 
 ## VMware Workstation Pro
 
-**VMware Workstation Pro** est un hyperviseur de type 2. Il s’installe sur un système d’exploitation existant et permet de créer des machines virtuelles sur cet ordinateur.
+**VMware Workstation Pro** est un <mark>hyperviseur de type 2</mark>. Il s’installe sur un système d’exploitation existant et permet de créer des machines virtuelles sur cet ordinateur.
 
 Fonctions importantes :
 
@@ -59,7 +59,7 @@ Pour créer une VM dans VMware Workstation Pro, il faut généralement :
 
 ## Ressources à attribuer
 
-Il ne faut pas attribuer toutes les ressources de l’ordinateur hôte à une seule VM. L’hôte doit garder suffisamment de ressources pour fonctionner correctement.
+**<mark>Il ne faut pas attribuer toutes les ressources de l’ordinateur hôte à une seule VM.</mark>** L’hôte doit garder suffisamment de ressources pour fonctionner correctement.
 
 | Ressource | Recommandation pratique |
 |---|---|
@@ -93,7 +93,8 @@ Les instantanés sont très utiles avant de :
 - Tester une mise à jour.
 - Faire un laboratoire qui pourrait endommager la VM.
 
-Un instantané ne remplace pas une sauvegarde complète. Pour protéger les données importantes, il faut aussi faire des copies ou des sauvegardes régulières.
+> [!WARNING]
+> <mark>Un instantané ne remplace pas une sauvegarde complète.</mark> Pour protéger les données importantes, il faut aussi faire des copies ou des sauvegardes régulières.
 
 ## Modes réseau
 
@@ -104,6 +105,9 @@ Le choix du mode réseau détermine comment la VM communique avec l’hôte, les
 | **NAT** | La VM reçoit une adresse IP dans un réseau virtuel et accède à Internet grâce à l’hôte. | Accéder à Internet facilement depuis la VM. |
 | **Bridged** | La VM est connectée au réseau physique de l’hôte et peut recevoir une adresse IP du même réseau local. | Faire apparaître la VM comme un autre ordinateur du réseau local. |
 | **Host-only** | La VM peut communiquer avec l’hôte et les autres VM du même réseau virtuel, mais n’a pas accès à Internet par défaut. | Créer un laboratoire isolé pour pratiquer sans affecter le réseau réel. |
+
+> [!TIP]
+> Moyen mnémotechnique : **NAT** = la VM sort par la porte de l’hôte. **Bridged** = la VM est un ordinateur de plus sur le réseau. **Host-only** = la VM est dans une salle fermée, sans Internet.
 
 ## Clonage
 
@@ -137,10 +141,11 @@ Même si une machine virtuelle est isolée, il faut adopter de bonnes pratiques 
 
 ## À retenir
 
-- La virtualisation permet d’exécuter plusieurs systèmes sur un même ordinateur.
-- VMware Workstation Pro est un hyperviseur de type 2.
-- L’hôte est l’ordinateur physique; la VM est l’invité.
-- Un fichier ISO sert à installer un système d’exploitation dans une VM.
-- Les instantanés permettent de revenir à un état antérieur.
-- NAT, bridged et host-only sont les principaux modes réseau.
-- Les clones facilitent la création de plusieurs VM similaires.
+> [!IMPORTANT]
+> - La virtualisation permet d’exécuter plusieurs systèmes sur un même ordinateur.
+> - VMware Workstation Pro est un hyperviseur de type 2.
+> - L’hôte est l’ordinateur physique; la VM est l’invité.
+> - Un fichier ISO sert à installer un système d’exploitation dans une VM.
+> - Les instantanés permettent de revenir à un état antérieur.
+> - NAT, bridged et host-only sont les principaux modes réseau.
+> - Les clones facilitent la création de plusieurs VM similaires.

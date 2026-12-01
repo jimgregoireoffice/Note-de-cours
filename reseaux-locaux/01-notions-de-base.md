@@ -2,7 +2,7 @@
 
 ## Qu’est-ce qu’un réseau local?
 
-Un **réseau local**, aussi appelé **LAN** (*Local Area Network*), permet de relier plusieurs appareils dans un même endroit, comme une maison, une école ou une entreprise.
+Un **réseau local**, aussi appelé **<mark>LAN</mark>** (*Local Area Network*), permet de relier plusieurs appareils dans un même endroit, comme une maison, une école ou une entreprise.
 
 Ces appareils peuvent être :
 
@@ -20,11 +20,11 @@ Le réseau local permet aux appareils de communiquer entre eux, de partager des 
 
 Un **commutateur**, souvent appelé **switch**, relie plusieurs appareils dans un même réseau local.
 
-Par exemple, dans une salle de classe, plusieurs ordinateurs peuvent être branchés à un commutateur avec des câbles Ethernet. Le commutateur envoie les informations seulement à l’appareil concerné.
+Par exemple, dans une salle de classe, plusieurs ordinateurs peuvent être branchés à un commutateur avec des câbles Ethernet. **<mark>Le commutateur envoie les informations seulement à l’appareil concerné.</mark>**
 
 ### Routeur
 
-Un **routeur** relie différents réseaux entre eux. Dans une maison, il relie généralement le réseau local à Internet.
+Un **routeur** relie <mark>différents réseaux entre eux</mark>. Dans une maison, il relie généralement le réseau local à Internet.
 
 Le routeur peut aussi offrir d’autres services :
 
@@ -60,7 +60,7 @@ L’adresse IP permet d’identifier l’appareil sur le réseau et de lui envoy
 
 L’**IPv4** (*Internet Protocol version 4*) est le format d’adresse IP le plus connu.
 
-Une adresse IPv4 est composée de **quatre séries de chiffres**, séparées par des points. Chaque série peut aller de **0 à 255**.
+Une adresse IPv4 est composée de **<mark>quatre séries de chiffres</mark>**, séparées par des points. Chaque série peut aller de **<mark>0 à 255</mark>**.
 
 Exemple :
 
@@ -105,7 +105,7 @@ Plusieurs appareils d’un même réseau local peuvent avoir des adresses IP pri
 
 ## Le masque de sous-réseau
 
-Le **masque de sous-réseau** indique quelle partie de l’adresse IP identifie le réseau et quelle partie identifie l’appareil.
+Le **masque de sous-réseau** indique <mark>quelle partie de l’adresse IP identifie le réseau et quelle partie identifie l’appareil</mark>.
 
 Le masque le plus courant dans les petits réseaux est :
 
@@ -123,7 +123,7 @@ On écrit souvent ce réseau sous la forme :
 
 ## La passerelle par défaut
 
-La **passerelle par défaut** est habituellement l’adresse du routeur. C’est le chemin que prend un appareil pour communiquer avec un autre réseau, comme Internet.
+La **passerelle par défaut** est habituellement l’adresse du routeur. C’est <mark>le chemin que prend un appareil pour communiquer avec un autre réseau</mark>, comme Internet.
 
 Exemple courant :
 
@@ -135,7 +135,7 @@ Si la passerelle est mal configurée, un appareil peut parfois communiquer avec 
 
 ## Le serveur DNS
 
-Le **DNS** (*Domain Name System*) traduit un nom de site Web en adresse IP.
+Le **DNS** (*Domain Name System*) traduit <mark>un nom de site Web en adresse IP</mark>.
 
 Par exemple, lorsqu’une personne écrit `www.google.com` dans un navigateur, le serveur DNS trouve l’adresse IP correspondante pour permettre la connexion.
 
@@ -143,7 +143,7 @@ Sans serveur DNS, il faudrait connaître l’adresse IP de chaque site Web pour 
 
 ## Le serveur DHCP
 
-Un **serveur DHCP** (*Dynamic Host Configuration Protocol*) attribue automatiquement une adresse IP et les paramètres réseau nécessaires aux appareils qui se connectent au réseau.
+Un **serveur DHCP** (*Dynamic Host Configuration Protocol*) <mark>attribue automatiquement une adresse IP</mark> et les paramètres réseau nécessaires aux appareils qui se connectent au réseau.
 
 Il peut fournir :
 
@@ -152,7 +152,7 @@ Il peut fournir :
 - Une passerelle par défaut.
 - Des serveurs DNS.
 
-Quand un appareil se connecte, il demande une configuration au serveur DHCP. Le serveur lui attribue alors une adresse IP disponible pour une durée limitée, appelée un **bail**.
+Quand un appareil se connecte, il demande une configuration au serveur DHCP. Le serveur lui attribue alors une adresse IP disponible pour une durée limitée, appelée un **<mark>bail</mark>**.
 
 ### Plage DHCP
 
@@ -168,7 +168,7 @@ Les adresses de la plage DHCP doivent appartenir au même sous-réseau que le r�
 
 ## Le mode NAT
 
-Le **NAT** (*Network Address Translation*) permet à plusieurs appareils d’un réseau privé d’accéder à Internet en utilisant une adresse IP publique commune.
+Le **NAT** (*Network Address Translation*) permet à plusieurs appareils d’un réseau privé <mark>d’accéder à Internet en utilisant une adresse IP publique commune</mark>.
 
 Dans un contexte de virtualisation, une machine virtuelle en mode NAT reçoit une adresse IP privée dans un réseau virtuel. Lorsqu’elle accède à Internet, le routeur ou l’ordinateur hôte traduit son trafic.
 
@@ -242,16 +242,20 @@ La sécurité d’un réseau local repose sur plusieurs éléments :
 
 Un serveur DHCP malveillant peut donner de mauvaises informations aux appareils, comme une fausse passerelle ou de faux serveurs DNS.
 
+> [!CAUTION]
+> C’est le principe de l’attaque par **DHCP spoofing** : un faux serveur DHCP peut détourner le trafic d’un appareil vers une fausse passerelle ou un faux DNS.
+
 ## À retenir
 
-- Un **réseau local** relie des appareils dans une même zone.
-- Le **commutateur** relie les appareils d’un même réseau.
-- Le **routeur** relie différents réseaux, notamment le réseau local et Internet.
-- L’**adresse IP** identifie un appareil sur un réseau.
-- Une adresse **IPv4** contient quatre nombres allant de 0 à 255, séparés par des points.
-- Le **masque de sous-réseau** définit les limites du réseau.
-- La **passerelle par défaut** est généralement l’adresse du routeur.
-- Le **DNS** traduit les noms de sites Web en adresses IP.
-- Le **DHCP** attribue automatiquement les configurations réseau.
-- Le **NAT** permet à plusieurs appareils d’un réseau privé d’accéder à Internet.
-- Le **pare-feu** filtre le trafic pour protéger le réseau.
+> [!IMPORTANT]
+> - Un **réseau local** relie des appareils dans une même zone.
+> - Le **commutateur** relie les appareils d’un même réseau.
+> - Le **routeur** relie différents réseaux, notamment le réseau local et Internet.
+> - L’**adresse IP** identifie un appareil sur un réseau.
+> - Une adresse **IPv4** contient quatre nombres allant de 0 à 255, séparés par des points.
+> - Le **masque de sous-réseau** définit les limites du réseau.
+> - La **passerelle par défaut** est généralement l’adresse du routeur.
+> - Le **DNS** traduit les noms de sites Web en adresses IP.
+> - Le **DHCP** attribue automatiquement les configurations réseau.
+> - Le **NAT** permet à plusieurs appareils d’un réseau privé d’accéder à Internet.
+> - Le **pare-feu** filtre le trafic pour protéger le réseau.

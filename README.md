@@ -2,6 +2,21 @@
 
 Bienvenue dans mon dépôt de notes pour mes cours en soutien informatique.
 
+## Légende des couleurs
+
+Chaque note utilise le même code visuel. Le but : repérer d’un coup d’œil ce qui est important, sans tout relire.
+
+| Repère | Signification |
+|---|---|
+| <mark>texte surligné</mark> | Terme clé ou définition à mémoriser. |
+| ![Note](https://img.shields.io/badge/-Note-0969da?style=flat-square) | Contexte ou précision utile, mais secondaire. |
+| ![Astuce](https://img.shields.io/badge/-Astuce-1a7f37?style=flat-square) | Truc, mnémotechnique ou méthode plus rapide. |
+| ![À retenir](https://img.shields.io/badge/-%C3%80%20retenir-8250df?style=flat-square) | L’essentiel de la note : ce qui peut tomber à l’examen. |
+| ![Attention](https://img.shields.io/badge/-Attention-9a6700?style=flat-square) | Piège ou erreur fréquente. |
+| ![Danger](https://img.shields.io/badge/-Danger-cf222e?style=flat-square) | Action risquée ou irréversible. |
+
+Une même couleur veut toujours dire la même chose, d’une note à l’autre. Les repères colorés s’affichent sur GitHub; dans un éditeur Markdown local, les encadrés apparaissent comme de simples citations et les pastilles ci-dessus ne s’affichent pas.
+
 ## Réseaux locaux
 
 Notes sur les réseaux locaux, l’adressage IP, le DHCP, le NAT, les routeurs et les pare-feu.

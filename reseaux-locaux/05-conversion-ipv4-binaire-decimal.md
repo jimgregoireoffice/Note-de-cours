@@ -22,7 +22,7 @@ Chaque position dans un octet correspond à une puissance de 2. Il faut le conna
 | Puissance | 2⁷ | 2⁶ | 2⁵ | 2⁴ | 2³ | 2² | 2¹ | 2⁰ |
 | Valeur | **128** | **64** | **32** | **16** | **8** | **4** | **2** | **1** |
 
-Quand le bit vaut 1, on additionne sa valeur; quand il vaut 0, on ne l’ajoute pas.
+**<mark>Quand le bit vaut 1, on additionne sa valeur; quand il vaut 0, on ne l’ajoute pas.</mark>**
 
 | Bit | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 |---|---|---|---|---|---|---|---|---|
@@ -196,15 +196,17 @@ Certains octets reviennent souvent dans les masques de sous-réseau. Les reconna
 | 254 | `11111110` | masque /31 |
 | 255 | `11111111` | masque /32, diffusion locale |
 
-On remarque que ces valeurs de masque sont toujours une suite de 1 suivie d’une suite de 0 : c’est la signature d’un masque de sous-réseau valide.
+> [!TIP]
+> On remarque que ces valeurs de masque sont toujours <mark>une suite de 1 suivie d’une suite de 0</mark> : c’est la signature d’un masque de sous-réseau valide.
 
 ## 5. Erreurs fréquentes
 
-- **Oublier les zéros à gauche** : `11001` doit s’écrire `00011001`. Sans les 8 bits, la position des bits change et la valeur devient fausse.
-- **Dépasser 255** : un octet ne peut pas valoir 256 ou plus. Une adresse comme `192.168.300.1` est invalide.
-- **Confondre bit et octet** : une adresse IPv4 a 32 bits, soit 4 octets, pas 8 bits.
-- **Lire les restes dans le mauvais sens** : dans la méthode des divisions, on lit du bas vers le haut.
-- **Sauter la vérification** : refaire le calcul dans l’autre sens permet de repérer une erreur immédiatement.
+> [!WARNING]
+> - **Oublier les zéros à gauche** : `11001` doit s’écrire `00011001`. Sans les 8 bits, la position des bits change et la valeur devient fausse.
+> - **Dépasser 255** : un octet ne peut pas valoir 256 ou plus. Une adresse comme `192.168.300.1` est invalide.
+> - **Confondre bit et octet** : une adresse IPv4 a 32 bits, soit 4 octets, pas 8 bits.
+> - **Lire les restes dans le mauvais sens** : dans la méthode des divisions, on lit du bas vers le haut.
+> - **Sauter la vérification** : refaire le calcul dans l’autre sens permet de repérer une erreur immédiatement.
 
 ## 6. Vérifier avec un calculateur
 
@@ -222,10 +224,11 @@ Résultats attendus : `10101000` et `168`.
 
 ## À retenir
 
-- Un octet = 8 bits, avec les valeurs 128, 64, 32, 16, 8, 4, 2, 1.
-- Décimal → binaire : soustraction des valeurs de position, ou divisions successives par 2 avec restes lus à l’envers.
-- Binaire → décimal : addition des valeurs sous les 1, ou doublement progressif de gauche à droite.
-- Une adresse IPv4 valide contient 4 octets, chacun entre 0 et 255, séparés par des points.
+> [!IMPORTANT]
+> - Un octet = 8 bits, avec les valeurs 128, 64, 32, 16, 8, 4, 2, 1.
+> - Décimal → binaire : soustraction des valeurs de position, ou divisions successives par 2 avec restes lus à l’envers.
+> - Binaire → décimal : addition des valeurs sous les 1, ou doublement progressif de gauche à droite.
+> - Une adresse IPv4 valide contient 4 octets, chacun entre 0 et 255, séparés par des points.
 
 ## Sources
 
