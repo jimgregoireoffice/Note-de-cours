@@ -35,6 +35,9 @@ Parmi les notions importantes, on retrouve :
 - Le pare-feu.
 - La sécurité du réseau.
 
+> [!TIP]
+> Les notions de cette liste reviennent dans toutes les notes du dossier. Chaque fichier suivant en détaille une partie : garder cette liste comme plan de révision.
+
 ## Objectif
 
-L’objectif est de comprendre comment fonctionne un réseau local, de savoir installer et configurer les équipements nécessaires, puis d’assurer la sécurité et le bon fonctionnement du réseau.
+<mark>L’objectif est de comprendre comment fonctionne un réseau local</mark>, de savoir installer et configurer les équipements nécessaires, puis d’assurer la sécurité et le bon fonctionnement du réseau.

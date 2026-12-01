@@ -19,12 +19,13 @@ Vérifier que deux machines virtuelles connectées au même réseau Host-only pe
 
 ## Importance du pare-feu
 
-Par défaut, le pare-feu Windows **bloque les requêtes d'écho ICMP entrantes** (le ping). Si le pare-feu est actif, le ping peut échouer avec « Délai d'attente dépassé » même si le réseau virtuel est bien configuré.
+Par défaut, le pare-feu Windows **<mark>bloque les requêtes d'écho ICMP entrantes</mark>** (le ping). Si le pare-feu est actif, le ping peut échouer avec « Délai d'attente dépassé » même si le réseau virtuel est bien configuré.
 
-- Le pare-feu doit être modifié **dans les VM**, et non sur l'hôte : c'est la VM qui reçoit le ping qui le bloque.
-- Pour un laboratoire, la méthode la plus simple est de **désactiver temporairement le pare-feu** sur les VM pendant le test.
-- Alternative plus sûre : garder le pare-feu actif et activer la règle entrante **Partage de fichiers et d'imprimantes (Demande d'écho - ICMPv4-In)**.
-- Réactiver le pare-feu après le test.
+> [!WARNING]
+> - Le pare-feu doit être modifié **<mark>dans les VM</mark>**, et non sur l'hôte : c'est la VM qui reçoit le ping qui le bloque.
+> - Pour un laboratoire, la méthode la plus simple est de **désactiver temporairement le pare-feu** sur les VM pendant le test.
+> - Alternative plus sûre : garder le pare-feu actif et activer la règle entrante **Partage de fichiers et d'imprimantes (Demande d'écho - ICMPv4-In)**.
+> - <mark>Réactiver le pare-feu après le test.</mark>
 
 ## Dépannage rapide
 
@@ -37,7 +38,8 @@ Par défaut, le pare-feu Windows **bloque les requêtes d'écho ICMP entrantes**
 
 ## À retenir
 
-- Les deux VM doivent être sur le même réseau Host-only.
-- Les adresses IP doivent être dans le même sous-réseau.
-- Le pare-feu des VM doit laisser passer l'ICMP (ou être désactivé temporairement).
-- Tester avec l'adresse IP, pas avec le nom de la machine.
+> [!IMPORTANT]
+> - Les deux VM doivent être sur le même réseau Host-only.
+> - Les adresses IP doivent être dans le même sous-réseau.
+> - Le pare-feu des VM doit laisser passer l'ICMP (ou être désactivé temporairement).
+> - Tester avec l'adresse IP, pas avec le nom de la machine.

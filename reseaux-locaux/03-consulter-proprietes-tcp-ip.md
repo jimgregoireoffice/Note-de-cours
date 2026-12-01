@@ -2,7 +2,7 @@
 
 ## Objectif
 
-Accéder aux propriétés IPv4 de la carte réseau à partir du Centre Réseau et partage, sans modifier la configuration.
+Accéder aux propriétés IPv4 de la carte réseau à partir du Centre Réseau et partage, <mark>sans modifier la configuration</mark>.
 
 ## 1. Ouvrir le Centre Réseau et partage
 
@@ -39,13 +39,15 @@ La fenêtre permet de vérifier si les paramètres suivants sont obtenus automat
 
 Sur la capture, les options **Obtenir automatiquement une adresse IP** et **Obtenir automatiquement les adresses des serveurs DNS** sont sélectionnées. Les champs manuels sont donc grisés.
 
+> [!NOTE]
 > Cette fenêtre montre le mode de configuration. Lorsque l’attribution est automatique, elle n’affiche pas les valeurs actuellement reçues. Pour les consulter, ouvrir l’invite de commandes et utiliser `ipconfig /all`.
 
 ## 5. Fermer sans modifier
 
 Cliquer sur **Annuler** pour quitter les propriétés IPv4 sans appliquer de changement, puis fermer les autres fenêtres.
 
-> Ne pas modifier les paramètres ni décocher TCP/IPv4 pour simplement les consulter. Une configuration incorrecte peut interrompre la connexion réseau.
+> [!WARNING]
+> <mark>Ne pas modifier les paramètres ni décocher TCP/IPv4</mark> pour simplement les consulter. Une configuration incorrecte peut interrompre la connexion réseau.
 
 ## Captures à placer dans le dépôt
 

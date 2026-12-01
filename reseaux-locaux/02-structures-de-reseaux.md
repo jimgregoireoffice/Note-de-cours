@@ -1,12 +1,12 @@
 # Structures de réseaux
 
-Il existe deux grandes structures de réseaux : le réseau **pair-à-pair** et le réseau **client/serveur**.
+Il existe deux grandes structures de réseaux : le réseau **<mark>pair-à-pair</mark>** et le réseau **<mark>client/serveur</mark>**.
 
 ## Réseau pair-à-pair
 
 Le réseau **pair-à-pair**, aussi appelé **P2P** (*Peer-to-Peer*), permet à plusieurs appareils de communiquer directement entre eux, sans serveur central obligatoire.
 
-Dans ce type de réseau, chaque appareil peut agir à la fois comme un **client** et comme un **serveur**. Par exemple, un ordinateur peut partager un dossier, tandis qu’un autre ordinateur peut y accéder.
+Dans ce type de réseau, **<mark>chaque appareil peut agir à la fois comme un client et comme un serveur</mark>**. Par exemple, un ordinateur peut partager un dossier, tandis qu’un autre ordinateur peut y accéder.
 
 Ce type de réseau est souvent utilisé par des particuliers à la maison. Il permet de connecter directement des appareils tels que :
 
@@ -29,7 +29,7 @@ Il peut aussi être utilisé dans un petit bureau, lorsqu’il y a peu d’appar
 
 - La sécurité et la gestion des accès sont plus difficiles à centraliser.
 - L’administration devient plus compliquée lorsque le nombre d’appareils augmente.
-- Les fichiers partagés dépendent de l’appareil qui les héberge : si cet appareil est éteint, la ressource n’est plus disponible.
+- Les fichiers partagés dépendent de l’appareil qui les héberge : <mark>si cet appareil est éteint, la ressource n’est plus disponible</mark>.
 - Les sauvegardes doivent souvent être faites sur plusieurs appareils.
 - Moins adapté aux organisations ayant plusieurs utilisateurs et beaucoup de données.
 
@@ -79,10 +79,14 @@ Un serveur peut offrir plusieurs services, tels que :
 | Sécurité | Moins facile à gérer | Meilleure lorsqu’elle est bien configurée |
 | Sauvegardes | Réparties sur plusieurs appareils | Plus faciles à centraliser |
 
+> [!TIP]
+> Règle rapide pour choisir : peu d’appareils, pas de serveur à gérer → **pair-à-pair**. Beaucoup d’utilisateurs, sécurité et sauvegardes à centraliser → **client/serveur**.
+
 ## À retenir
 
-- Le réseau **pair-à-pair** permet aux appareils de partager directement des ressources entre eux.
-- Il est souvent utilisé à la maison, mais peut aussi convenir à un très petit bureau.
-- Le réseau **client/serveur** utilise un serveur pour offrir des services aux clients.
-- Il est généralement utilisé dans les entreprises et les organisations.
-- Le réseau client/serveur coûte généralement plus cher, mais facilite la gestion centralisée, la sécurité et les sauvegardes.
+> [!IMPORTANT]
+> - Le réseau **pair-à-pair** permet aux appareils de partager directement des ressources entre eux.
+> - Il est souvent utilisé à la maison, mais peut aussi convenir à un très petit bureau.
+> - Le réseau **client/serveur** utilise un serveur pour offrir des services aux clients.
+> - Il est généralement utilisé dans les entreprises et les organisations.
+> - Le réseau client/serveur coûte généralement plus cher, mais facilite la gestion centralisée, la sécurité et les sauvegardes.

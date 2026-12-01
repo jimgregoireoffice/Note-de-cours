@@ -10,7 +10,7 @@ Le DNS permet de trouver l’adresse IP associée à un nom de domaine. Windows 
 ipconfig /flushdns
 ```
 
-Cette commande vide et réinitialise le cache du résolveur DNS de Windows. Elle supprime les entrées ajoutées dynamiquement, y compris les réponses négatives (échecs mémorisés). Les prochaines recherches concernées pourront donc interroger de nouveau le serveur DNS.
+Cette commande <mark>vide et réinitialise le cache du résolveur DNS de Windows</mark>. Elle supprime les entrées ajoutées dynamiquement, y compris les réponses négatives (échecs mémorisés). Les prochaines recherches concernées pourront donc interroger de nouveau le serveur DNS.
 
 ## Pourquoi est-ce utile?
 
@@ -45,15 +45,17 @@ ipconfig /displaydns
 
 ## Limites importantes
 
-- La commande ne change pas l’adresse IP de l’ordinateur et ne renouvelle pas son bail DHCP.
-- Elle ne vide pas le cache du serveur DNS ni tous les caches propres aux applications ou aux navigateurs.
-- Elle ne corrige pas une panne de connexion ni une mauvaise configuration du serveur DNS.
-- Les entrées provenant du fichier local `hosts` ne sont pas éliminées par cette opération.
-- Ce n’est pas une commande à exécuter systématiquement : le cache est normalement utile et se reconstruit au fil des recherches.
+> [!WARNING]
+> - La commande ne change pas l’adresse IP de l’ordinateur et ne renouvelle pas son bail DHCP.
+> - Elle ne vide pas le cache du serveur DNS ni tous les caches propres aux applications ou aux navigateurs.
+> - Elle ne corrige pas une panne de connexion ni une mauvaise configuration du serveur DNS.
+> - Les entrées provenant du fichier local `hosts` ne sont pas éliminées par cette opération.
+> - Ce n’est pas une commande à exécuter systématiquement : le cache est normalement utile et se reconstruit au fil des recherches.
 
 ## À retenir
 
-`ipconfig /flushdns` sert à vider le cache DNS local pour faciliter le dépannage de la résolution des noms. Ce n’est pas une commande pour changer son adresse IP ou accélérer systématiquement Internet.
+> [!IMPORTANT]
+> `ipconfig /flushdns` sert à vider le cache DNS local pour faciliter le dépannage de la résolution des noms. Ce n’est pas une commande pour changer son adresse IP ou accélérer systématiquement Internet.
 
 ## Source
 
