@@ -17,4 +17,5 @@ Notes sur les réseaux locaux, l’adressage IP, le DHCP, le NAT, les routeurs e
 
 Notes et laboratoires réalisés avec **VMware Workstation Pro**.
 
-- [Notions essentielles de la virtualisation](virtualisation/02-notions-essentielles.md)
+- [Notions essentielles de la virtualisation](virtualisation/00-notions-essentielles.md)
+- [Ping entre deux VM en mode Host-only](virtualisation/01-ping-host-only.md)
