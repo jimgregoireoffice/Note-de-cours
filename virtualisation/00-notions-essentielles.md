@@ -149,3 +149,13 @@ Même si une machine virtuelle est isolée, il faut adopter de bonnes pratiques 
 > - Les instantanés permettent de revenir à un état antérieur.
 > - NAT, bridged et host-only sont les principaux modes réseau.
 > - Les clones facilitent la création de plusieurs VM similaires.
+
+## Pour aller plus loin
+
+Cette note donne la vue d’ensemble. Les notes suivantes approfondissent chacune des parties :
+
+- [Hyperviseurs et technologies](02-hyperviseurs-et-technologies.md) : type 1 et type 2, VT-x et AMD-V, Hyper-V, émulation et conteneurs.
+- [Ressources, disques virtuels et VMware Tools](03-ressources-disques-et-vmware-tools.md) : vCPU, RAM, fichiers de la VM, disques alloués ou dynamiques, installation des Tools.
+- [Le réseau virtuel de VMware Workstation](04-reseau-virtuel-vmware.md) : VMnet, NAT, redirection de port, bridged et host-only en détail.
+- [Sécurité, dépannage et laboratoires](05-securite-depannage-et-labo.md) : risques, instantanés et clones, pannes fréquentes, exercices.
+- [Fiche de révision et lexique](06-fiche-revision-et-lexique.md) : l’essentiel à réviser avant une évaluation.
